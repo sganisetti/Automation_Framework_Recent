@@ -1,0 +1,27 @@
+{
+  "version": 2,
+  "dgSpecHash": "6iJdObbqnmY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SairamGanisetti\\source\\repos\\AutomationFrameWork\\AutomationFrameWork\\BusinessLogicLayer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\dotnetseleniumextras.waithelpers\\3.11.0\\dotnetseleniumextras.waithelpers.3.11.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.3\\microsoft.extensions.configuration.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.3\\microsoft.extensions.configuration.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.3\\microsoft.extensions.configuration.fileextensions.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.3\\microsoft.extensions.configuration.json.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.3\\microsoft.extensions.fileproviders.abstractions.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.3\\microsoft.extensions.fileproviders.physical.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.3\\microsoft.extensions.filesystemglobbing.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.3\\microsoft.extensions.primitives.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.support\\4.40.0\\selenium.support.4.40.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver\\4.40.0\\selenium.webdriver.4.40.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver.chromedriver\\144.0.7559.13300\\selenium.webdriver.chromedriver.144.0.7559.13300.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver.geckodriver\\0.36.0\\selenium.webdriver.geckodriver.0.36.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver.geckodriver.win64\\0.36.0\\selenium.webdriver.geckodriver.win64.0.36.0.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\selenium.webdriver.msedgedriver\\144.0.3719.104\\selenium.webdriver.msedgedriver.144.0.3719.104.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\system.io.pipelines\\10.0.3\\system.io.pipelines.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\system.text.encodings.web\\10.0.3\\system.text.encodings.web.10.0.3.nupkg.sha512",
+    "C:\\Users\\SairamGanisetti\\.nuget\\packages\\system.text.json\\10.0.3\\system.text.json.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}
